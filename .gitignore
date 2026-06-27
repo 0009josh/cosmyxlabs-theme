@@ -1,0 +1,12 @@
+# WordPress core — não versionar
+wp-config.php
+wp-content/uploads/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
